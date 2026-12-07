@@ -14,7 +14,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     match args[0].as_str() {
         "add" => {
             if args.len() < 5 {
-                return Err("usage: sigmaos-bugtracker add <id> <title> <package> <severity> [description]".into());
+                return Err(
+                    "usage: sigmaos-bugtracker add <id> <title> <package> <severity> [description]"
+                        .into(),
+                );
             }
             let severity = match args[4].as_str() {
                 "critical" => sigmaos_bugtracker::BugSeverity::Critical,
