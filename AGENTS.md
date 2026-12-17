@@ -46,3 +46,7 @@ Architecture inspired by:
 - SigmaOS Bug Tracker (issue management)
 - Debian BTS (Bug Tracking System)
 - Red Hat Bugzilla (enterprise bug tracking)
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-bugtracker-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
