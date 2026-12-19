@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bugtracker-maintenance
-description: Maintain SigmaOS-bugtracker (system): SigmaOS bugtracker component - SigmaOS bug tracking and issue management
+description: "Maintain SigmaOS-bugtracker (system): SigmaOS bugtracker component - SigmaOS bug tracking and issue management"
 ---
 
 # SigmaOS-bugtracker Maintenance & Parity Skill
