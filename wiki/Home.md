@@ -1,6 +1,6 @@
 # SigmaOS-bugtracker
 
-SigmaOS bugtracker component - SigmaOS bug tracking and issue management
+SigmaOS bugtracker - SigmaOS bug tracking and issue management.
 
 ## Overview
 
