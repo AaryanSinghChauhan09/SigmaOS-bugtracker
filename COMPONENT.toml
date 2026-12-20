@@ -1,7 +1,7 @@
 [component]
 name = "bugtracker"
 version = "0.1.0"
-description = "SigmaOS bugtracker component - SigmaOS bug tracking and issue management"
+description = "SigmaOS bugtracker - SigmaOS bug tracking and issue management"
 license = "GPL-3.0-or-later"
 category = "System"
 keywords = ["sigmaos", "bug", "tracker", "issue", "management"]
