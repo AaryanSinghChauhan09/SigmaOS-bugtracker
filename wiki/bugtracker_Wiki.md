@@ -6,7 +6,7 @@ SigmaOS bugtracker component - SigmaOS bug tracking and issue management
 
 SigmaOS-bugtracker is a SigmaOS component. **Category:** System
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-bugtracker`
 
 **Depends on:** (none)
 

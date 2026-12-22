@@ -8,5 +8,9 @@ keywords = ["sigmaos", "bug", "tracker", "issue", "management"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-bugtracker"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-bugtracker.git"
 
+[contract]
+provides = ["sigmaos-bugtracker"]
+depends_on = []
+
 [maturity]
 status = "implemented"
