@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS bugtracker component - SigmaOS bug tracking and issue management
+- **Description:** SigmaOS bugtracker - SigmaOS bug tracking and issue management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `bugtracker` · Version `0.1.0` · Kind `-bugtracker` · Category `System`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
