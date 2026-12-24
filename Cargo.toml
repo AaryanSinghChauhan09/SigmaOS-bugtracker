@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-bugtracker"
-description = "SigmaOS bugtracker - SigmaOS bug tracking and issue management"
+description = "Bugtracker - SigmaOS bug tracking and issue management"
 
 [lib]
 name = "sigmaos_bugtracker"

@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-bugtracker"
 version = "0.1.0"
-description = "SigmaOS bugtracker - SigmaOS bug tracking and issue management"
+description = "Bugtracker - SigmaOS bug tracking and issue management"
 language = "rust"
 license = "GPL-3.0-or-later"
 category = "Applications"

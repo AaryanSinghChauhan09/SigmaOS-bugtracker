@@ -1,10 +1,10 @@
 # SigmaOS-bugtracker
 
-SigmaOS bugtracker - SigmaOS bug tracking and issue management.
+Bugtracker - SigmaOS bug tracking and issue management.
 
 ## Overview
 
-`SigmaOS-bugtracker` — SigmaOS bugtracker - SigmaOS bug tracking and issue management. It follows the fleet-wide
+`SigmaOS-bugtracker` — Bugtracker - SigmaOS bug tracking and issue management. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

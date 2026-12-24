@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-bugtracker
-- **Description:** SigmaOS bugtracker - SigmaOS bug tracking and issue management
+- **Description:** Bugtracker - SigmaOS bug tracking and issue management
 - **Implementation:** Rust — 2 source file(s), ~423 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
